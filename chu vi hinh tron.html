@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <div class="box">
+            <h2>Tính Hình Tròn</h2>
+            <p>Nhập bán kính để bắt đầu</p>
+
+            <input type="number" id="radius" placeholder="nhập số" />
+
+            <div>
+                <button class="btn-s" onclick="tinhS()">Diện Tích</button>
+                <button class="btn-c" onclick="tinhC()">Chu Vi</button>
+            </div>
+
+            <div id="ketQua">Chưa có kết quả</div>
+        </div>
+
+        <script>
+            function tinhS() {
+                let r = parseFloat(document.getElementById("radius").value);
+
+                let dienTich = r * r * 3.14;
+
+                document.getElementById("ketQua").innerHTML =
+                    "Diện tích: " + dienTich.toFixed(2);
+            }
+
+            function tinhC() {
+                let r = parseFloat(document.getElementById("radius").value);
+
+                let chuVi = 2 * r * 3.14;
+
+                document.getElementById("ketQua").innerHTML =
+                    "Chu vi: " + chuVi.toFixed(2);
+            }
+        </script>
+    </body>
+</html>
