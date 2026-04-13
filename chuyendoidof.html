@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+       <input type="number" placeholder="Nhập số độ C"  id="c">
+    <button onclick="chuyenDoi()">Nhập</button>
+    <p id="result"></p>
+<br>
+
+    <script >
+        function chuyenDoi() {
+    let doC = document.getElementById("c").value;
+    let doF = (doC * 9) / 5 + 32;
+    document.getElementById("result").innerHTML = "Nhiệt độ F là: " + doF;
+};
+
+    </script>
+</html>
